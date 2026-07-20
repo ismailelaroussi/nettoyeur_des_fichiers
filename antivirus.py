@@ -4,7 +4,7 @@ import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 import requests
 
-CLE_VIRUSTOTAL = "52b3839405919f10830b2208a42fd45f5f33f1bf7338981c3d37ec7f580db092"
+CLE_VIRUSTOTAL = "***************************************************************"
 
 class ApplicationSecurite:
     def __init__(self, fenetre):
